@@ -1,4 +1,4 @@
-package com.bank.userservice;
+package com.bank.userService;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
